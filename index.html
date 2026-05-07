@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Cathie Leigh Inc powered by LDI | Emergency Freight Recovery</title>
+<style>
+:root{
+  --bg:#0d1723;
+  --panel:#132234;
+  --text:#f7f9fc;
+  --muted:#cbd5e2;
+  --red:#bb1642;
+  --gold:#f2d59b;
+  --line:rgba(255,255,255,.16);
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:
+    linear-gradient(90deg,rgba(8,14,22,.95),rgba(8,14,22,.78),rgba(8,14,22,.94)),
+    url('hero.jpg') center/cover fixed;
+}
+.wrap{width:min(1180px,94%);margin:auto;padding:22px 0 56px}
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:22px;
+  flex-wrap:wrap;
+  padding:14px 18px;
+  border:1px solid var(--line);
+  border-radius:18px;
+  background:rgba(13,23,35,.72);
+  backdrop-filter:blur(7px);
+  box-shadow:0 18px 45px rgba(0,0,0,.32);
+}
+.brand{display:flex;align-items:center;gap:15px;min-width:300px}
+.brand-mark{
+  width:82px;
+  height:82px;
+  object-fit:contain;
+  border-radius:12px;
+  padding:0;
+  background:transparent;
+  box-shadow:0 0 18px rgba(187,22,66,.18);
+}
+.brand-name{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+}
+.signature{
+  width:min(430px,68vw);
+  max-height:76px;
+  object-fit:contain;
+  display:block;
+  filter:brightness(1.28) contrast(1.18) drop-shadow(0 2px 7px rgba(0,0,0,.70));
+}
+.fallback-title{
+  display:none;
+  font-size:30px;
+  font-weight:800;
+  letter-spacing:.02em;
+}
+.powered{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:var(--gold);
+  letter-spacing:.075em;
+  font-size:12.5px;
+  margin-top:3px;
+  text-transform:uppercase;
+}
+.powered img{height:24px;width:auto;object-fit:contain;background:rgba(255,255,255,.88);border-radius:6px;padding:2px 5px}
+.contactmini{text-align:right;color:var(--muted);font-size:14px;line-height:1.58}
+.contactmini .label{color:var(--gold);font-weight:bold;text-transform:uppercase;font-size:12px;letter-spacing:.08em}
+.contactmini strong{color:var(--text)}
+.contactmini a{color:var(--text);text-decoration:none}
+.contactmini a:hover{text-decoration:underline}
+.ticker{margin:18px 0 10px;padding:12px 18px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.055);overflow:hidden;white-space:nowrap}
+.ticker span{display:inline-block;padding-right:90px;color:#dfe8f5;animation:slide 31s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+.hero{display:grid;grid-template-columns:1.12fr .88fr;gap:30px;padding:48px 0 34px;align-items:start}
+.tag{display:inline-block;color:var(--gold);background:rgba(187,22,66,.18);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-weight:bold;margin-bottom:18px;letter-spacing:.02em}
+h1{font-size:clamp(42px,7vw,84px);line-height:.93;margin:0 0 18px;letter-spacing:-.055em}
+.kicker{font-size:24px;line-height:1.35;color:var(--gold);font-weight:bold;margin-bottom:18px}
+.lead{font-size:20.5px;line-height:1.58;color:var(--muted);max-width:770px}
+.panel,.card,.contact{background:rgba(18,32,48,.86);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.panel h2,.contact h2{margin-top:0}
+.point{padding:14px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.04);margin-top:12px;color:var(--muted)}
+.point strong{display:block;color:var(--text);margin-bottom:4px}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:15px 19px;border-radius:13px;text-decoration:none;font-weight:bold;color:white;background:linear-gradient(135deg,#d22150,#8b1f3b);border:1px solid rgba(255,255,255,.16);box-shadow:0 0 18px rgba(187,22,66,.20);transition:.18s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 0 28px rgba(187,22,66,.38)}
+.btn.alt{background:rgba(255,255,255,.075)}
+.btn.call{animation:pulse 1.9s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 16px rgba(187,22,66,.25)}50%{box-shadow:0 0 34px rgba(187,22,66,.62)}}
+.quote{font-size:25px;line-height:1.38;color:var(--gold);font-style:italic;border-left:4px solid var(--red);padding:22px 24px;background:rgba(255,255,255,.04);border-radius:0 14px 14px 0;margin-top:18px}
+.section{padding:26px 0}
+.section h2{font-size:clamp(30px,4vw,50px);margin-bottom:14px}
+.section p,.card p,.contact p{color:var(--muted);line-height:1.62}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.card h3{margin-top:0;font-size:22px}
+.contact{margin-top:16px;background:linear-gradient(135deg,rgba(20,36,55,.92),rgba(36,28,43,.88))}
+.footer{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;color:var(--muted);font-size:14px;line-height:1.65}
+.sound{position:fixed;right:18px;bottom:18px;z-index:50;border:1px solid var(--line);border-radius:999px;background:rgba(18,29,43,.92);color:white;padding:11px 14px;cursor:pointer}
+@media(max-width:900px){
+  .hero,.grid{grid-template-columns:1fr}
+  .contactmini{text-align:left}
+  h1{font-size:52px}
+  .topbar{padding:14px}
+  .brand{align-items:flex-start}
+  .brand-mark{width:70px;height:70px}
+}
+</style>
+</head>
+<body>
+<button class="sound" onclick="toggleSound()">Sound: <span id="soundState">OFF</span></button>
+<div class="wrap">
+<header class="topbar">
+  <div class="brand">
+    <img class="brand-mark" src="cli-logo.png" alt="Cathie Leigh Inc logo">
+    <div class="brand-name">
+      <img class="signature" src="signature.png" alt="Cathie Leigh Inc" onerror="this.style.display='none';document.querySelector('.fallback-title').style.display='block';">
+      <div class="fallback-title">Cathie Leigh Inc</div>
+      <div class="powered"><span>powered by</span><img src="ldi-logo.png" alt="LDI"><span>Recover • Protect • Grow</span></div>
+    </div>
+  </div>
+  <div class="contactmini">
+    <div class="label">24-hour recovery contacts</div>
+    <strong>Office:</strong> <a href="tel:18445408730">(844) 540-8730</a> Option 1 / Ext 402<br>
+    <strong>Direct:</strong> <a href="tel:18452064689">(845) 206-4689</a><br>
+    <strong>Cell:</strong> <a href="tel:18452403442">(845) 240-3442</a><br>
+    <a href="mailto:postal@cathieleigh.com">postal@cathieleigh.com</a> · <a href="mailto:postal@shipldi.com">postal@shipldi.com</a>
+  </div>
+</header>
+
+<div class="ticker"><span id="clockTicker">LOADING OPERATIONS CLOCKS...</span></div>
+
+<section class="hero">
+  <div>
+    <div class="tag">WHEN MINUTES MATTER MORE THAN MILES.</div>
+    <h1>We pull freight out of the fire.</h1>
+    <div class="kicker">Emergency recovery and coverage support when the freight still has to move.</div>
+    <div class="lead">
+      Call-outs. No-shows. Fall-offs. Breakdowns. Missed relays. HOS issues. Overflow. Vacation coverage.
+      Illness. Injury. Scheduling conflicts. Last-minute freight that still has to move.
+      <br><br>
+      Cathie Leigh Inc powered by LDI helps recover time-sensitive shipments across the lower 48 with careful execution, honest communication, and real human accountability.
+    </div>
+    <div class="buttons">
+      <a class="btn call clickSound" href="tel:18445408730">Call 24hr Office</a>
+      <a class="btn clickSound" href="mailto:postal@cathieleigh.com?cc=postal@shipldi.com&subject=Emergency%20Freight%20Recovery%20Request">Request Recovery Support</a>
+      <a class="btn alt clickSound" href="https://www.eia.gov/petroleum/gasdiesel/" target="_blank">DOE Fuel Index</a>
+      <a class="btn alt clickSound" href="https://www.weather.gov/" target="_blank">Weather & Routing</a>
+      <a class="btn alt clickSound" href="https://www.shipldi.com" target="_blank">Powered by LDI</a>
+    </div>
+    <div class="quote">When schedules shift, pressure builds, and the freight still has to move — we help recover the plan.</div>
+  </div>
+  <aside class="panel">
+    <h2>Recovery support, not commodity noise.</h2>
+    <div class="point"><strong>Recover</strong>Driver call-outs, no-shows, fall-offs, breakdowns, missed pickups, failed relays, backlog, overflow, and last-second freight that still needs a clean answer.</div>
+    <div class="point"><strong>Protect</strong>Appointments, product integrity, private customer relationships, production schedules, store replenishment, and coverage before a problem becomes a public failure.</div>
+    <div class="point"><strong>Grow</strong>Backup capacity while you scale, test new lanes, cover seasonal spikes, support proposal development, and strengthen your operation without pretending everything always goes perfectly.</div>
+  </aside>
+</section>
+
+<section class="section">
+  <h2>Equipment & Recovery Solutions</h2>
+  <p>From the smallest urgent hand-carry style recovery to full truckload replacement coverage, we focus on practical solutions when timing matters most.</p>
+  <div class="grid">
+    <div class="card"><h3>Small, Urgent & Confidential</h3><p>SUV, cargo van, sprinter, box truck, two-person support, residential pickup, production support, event recovery, and double-blind or discreet shipment coordination.</p></div>
+    <div class="card"><h3>Truckload Recovery</h3><p>53’ dry van, refrigerated trailers, team service, dedicated recovery, missed-pickup replacement, expedited freight, power-only support, and emergency overflow coverage.</p></div>
+    <div class="card"><h3>Specialized Support</h3><p>Flatbed, step deck, lowboy/RGN, oversize coordination, yard overflow, industrial recovery, weather reroutes, dock delays, and unusual freight situations that need calm execution.</p></div>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Need backup capacity?</h2>
+  <p>Send the lane, commodity, equipment needed, timing, pickup/delivery windows, and any special requirements. Tell us what changed, what could change, or what cannot fail.</p>
+  <div class="buttons">
+    <a class="btn call clickSound" href="tel:18445408730">Call Now</a>
+    <a class="btn clickSound" href="mailto:postal@cathieleigh.com?cc=postal@shipldi.com&subject=Emergency%20Freight%20Recovery%20Request">Email Dispatch</a>
+  </div>
+  <p><strong>MC#471231 | USDOT#2231470 | SCAC: LDYN</strong><br>Cathie Leigh Inc powered by LDI · agency office of Logistic Dynamics.</p>
+</section>
+
+<div class="footer">Cathie Leigh Inc powered by LDI is built around careful execution, honest communication, and transparent accountability. This page is a relationship-first contact point for emergency capacity, overflow freight, and time-sensitive logistics recovery support.</div>
+</div>
+
+<script>
+let soundOn=false, audioCtx=null;
+function toggleSound(){soundOn=!soundOn;document.getElementById('soundState').textContent=soundOn?'ON':'OFF';if(soundOn) tone([523,659,784],0.08);}
+function tone(notes=[523],dur=.07){if(!soundOn)return;audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();let t=audioCtx.currentTime;notes.forEach((n,i)=>{let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='square';o.frequency.value=n;g.gain.setValueAtTime(.0001,t+i*.055);g.gain.exponentialRampToValueAtTime(.025,t+i*.055+.01);g.gain.exponentialRampToValueAtTime(.0001,t+i*.055+dur);o.connect(g);g.connect(audioCtx.destination);o.start(t+i*.055);o.stop(t+i*.055+dur+.02);});}
+document.querySelectorAll('.clickSound').forEach(el=>el.addEventListener('click',()=>tone([392,523],.06)));
+function clockLine(){
+  const zones=[['San Juan','America/Puerto_Rico'],['New York','America/New_York'],['Chicago','America/Chicago'],['Denver','America/Denver'],['Los Angeles','America/Los_Angeles']];
+  const fmt=z=>new Intl.DateTimeFormat('en-US',{timeZone:z,hour:'numeric',minute:'2-digit'}).format(new Date());
+  const s=zones.map(z=>`${z[0]} ${fmt(z[1])}`).join('  •  ');
+  const ops=['24HR RECOVERY SUPPORT','DRIVER NO-SHOWS','HOS ISSUES','BREAKDOWNS','FALL-OFFS','OVERFLOW','EXPEDITED','POWER ONLY','DOUBLE-BLIND SUPPORT','CHECK DOE DIESEL INDEX','CHECK WEATHER BEFORE ROUTING','MINUTES MATTER MORE THAN MILES','MONEY MATTERS LESS THAN MATERIAL'].join('  •  ');
+  document.getElementById('clockTicker').textContent=s+'  •  '+ops+'  •  '+s+'  •  '+ops;
+}
+clockLine();setInterval(clockLine,30000);
+</script>
+</body>
+</html>
